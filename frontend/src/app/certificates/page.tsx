@@ -30,7 +30,7 @@ export default function CertificatesPage() {
     setCopiedId(cert.id);
     setTimeout(() => setCopiedId(null), 1500);
   };
- console.log(certificate)
+ console.log(certificates)
   return (
     <ProtectedRoute allowedRoles={["student"]}>
       <div className="flex min-h-screen flex-col">
